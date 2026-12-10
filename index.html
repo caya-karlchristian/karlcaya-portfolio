@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Karl Christian M. Caya — UI/UX Designer, Front-End Developer, and Product & Project Lead." />
+  <title>KARL CAYA | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-lockup" aria-label="Karl Caya Portfolio Home">
+        <img src="assets/My Logo.png" alt="KC Monogram Logo" class="brand-logo" />
+        <span class="brand-text">KARL CAYA <em>Portfolio</em></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Homepage Hero Card -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-panel">
+          <div class="hero-media">
+            <img src="assets/Heropage Image.png" alt="Highlight of myself and all of my projects" />
+          </div>
+
+          <div class="hero-content">
+            <p class="hero-kicker">UI/UX DESIGN · FRONT-END · PRODUCT EXECUTION</p>
+            <h1>Designing clear user workflows <em>and responsive interfaces.</em></h1>
+            <p class="hero-summary">
+              I’m <strong>Karl Christian M. Caya</strong>, a BSIT student and creative leader focused on translating
+              complex operational needs into intuitive prototypes, structured policies, and clean front-end experiences.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-coral">VIEW CASE STUDIES</a>
+              <a href="#contact" class="btn btn-outline-dark">GET IN TOUCH</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Showcase -->
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <p class="section-label">SELECTED CASE STUDIES · CLICK ANY PICTURE TO VIEW PROJECT</p>
+            <h2>Projects</h2>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter projects">
+            <button class="filter-pill is-active" type="button" data-filter="all">All</button>
+            <button class="filter-pill" type="button" data-filter="uiux">UI/UX &amp; Product</button>
+            <button class="filter-pill" type="button" data-filter="frontend">Front-End &amp; Systems</button>
+          </div>
+        </div>
+
+        <div class="projects-row">
+          <!-- Card 1: RIS -->
+          <article class="project-card" data-category="uiux frontend" data-project="ris">
+            <button
+              type="button"
+              class="project-thumb project-trigger"
+              data-open-project="ris"
+              aria-label="View full case study for Registrar Information System (RIS) for PUP Taguig"
+            >
+              <img src="assets/RIS Image.png" alt="Registrar Information System mockup" />
+              <span class="thumb-badge">VIEW PROJECT</span>
+            </button>
+            <div class="project-body">
+              <p class="project-role">UI/UX Designer, Project Manager &amp; Policy Maker</p>
+              <h3>Registrar Information System (RIS)</h3>
+              <p class="project-desc">
+                Web-based document-request management system for PUP Taguig built with Laravel, React, Tailwind CSS,
+                and MySQL—evaluated across 246 functional test cases, k6 load testing, and 636 UAT respondents.
+              </p>
+              <div class="project-footer">
+                <img src="assets/Figma-logo.svg.webp" alt="Figma" class="tool-icon" />
+                <div class="project-tags">
+                  <span class="tag-chip">Workflow &amp; Design</span>
+                  <span class="tag-chip">Policy &amp; Delivery</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: PawProtect -->
+          <article class="project-card" data-category="uiux" data-project="pawprotect">
+            <button
+              type="button"
+              class="project-thumb project-trigger"
+              data-open-project="pawprotect"
+              aria-label="View full case study for PawProtect"
+            >
+              <img src="assets/PawProtect Image.png" alt="PawProtect mobile application screens" />
+              <span class="thumb-badge">VIEW PROJECT</span>
+            </button>
+            <div class="project-body">
+              <p class="project-role">UI/UX Designer &amp; Project Manager (PawPals)</p>
+              <h3>PawProtect</h3>
+              <p class="project-desc">
+                Human-Computer Interaction mobile application prototype in Figma for rabies prevention in the Philippines,
+                featuring QR vaccination profiles, drive locators, and community risk alerts.
+              </p>
+              <div class="project-footer">
+                <img src="assets/Figma-logo.svg.webp" alt="Figma" class="tool-icon" />
+                <div class="project-tags">
+                  <span class="tag-chip">Mobile UI/UX</span>
+                  <span class="tag-chip">HCI Prototyping</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Quirx -->
+          <article class="project-card" data-category="frontend uiux" data-project="quirx">
+            <button
+              type="button"
+              class="project-thumb project-trigger"
+              data-open-project="quirx"
+              aria-label="View full case study for Quirx"
+            >
+              <img src="assets/Quirx Image.png" alt="Quirx collaborative task management interface" />
+              <span class="thumb-badge">VIEW PROJECT</span>
+            </button>
+            <div class="project-body">
+              <p class="project-role">UI/UX Designer, Documentation &amp; Front-End Contributor</p>
+              <h3>Quirx</h3>
+              <p class="project-desc">
+                Java/JavaFX desktop task and workspace management system with 11 documented use cases, UML design,
+                multiple data structures, and UI layouts crafted in Figma and Canva.
+              </p>
+              <div class="project-footer">
+                <img src="assets/Figma-logo.svg.webp" alt="Figma" class="tool-icon" />
+                <div class="project-tags">
+                  <span class="tag-chip">Java/JavaFX</span>
+                  <span class="tag-chip">UI/UX Layout</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience" class="info-section">
+      <div class="container">
+        <p class="section-label">LEADERSHIP &amp; ACADEMIC BACKGROUND</p>
+        <h2>Experience</h2>
+
+        <div class="cream-grid-2">
+          <article class="cream-card org-card">
+            <img src="assets/Computer Society Logo.png" alt="Computer Society of PUP-Taguig Logo" class="org-badge" />
+            <div>
+              <span class="meta-pill">AY 2026–2027</span>
+              <h3>Co-Director for Creatives · Computer Society of PUP-Taguig</h3>
+              <p>
+                Direct graphic publications, maintain cohesive visual identity across student initiatives, and served as
+                Event Head for the DSDB: Digital Skills and Design Bootcamp webinar.
+              </p>
+            </div>
+          </article>
+
+          <article class="cream-card org-card">
+            <img src="assets/PUP Logo.webp" alt="Polytechnic University of the Philippines Logo" class="org-badge" />
+            <div>
+              <span class="meta-pill">2023 – Present</span>
+              <h3>BS Information Technology · PUP – Taguig Campus</h3>
+              <p>
+                Focused on UI/UX design, human-centered workflows, front-end implementation, operational policy
+                design, and collaborative software delivery.
+              </p>
+            </div>
+          </article>
+
+          <article class="cream-card org-card">
+            <img src="assets/Tagscie Logo.png" alt="Taguig Science High School Logo" class="org-badge" />
+            <div>
+              <span class="meta-pill">2021 – 2023</span>
+              <h3>STEM Track · Taguig Science High School</h3>
+              <p>
+                Completed secondary education in the Science, Technology, Engineering, and Mathematics strand in Taguig City.
+              </p>
+            </div>
+          </article>
+
+          <article class="cream-card">
+            <span class="meta-pill">HIGHLIGHTS</span>
+            <h3>Measurable Execution</h3>
+            <p>
+              Achieved a 4.69 grand mean across 636 UAT respondents, 67.24%–89.29% faster workflow trials, and 246
+              functional test cases on the Registrar Information System (RIS).
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="info-section info-section-alt">
+      <div class="container">
+        <p class="section-label">TOOLKIT</p>
+        <h2>Skills</h2>
+
+        <div class="cream-grid-3">
+          <article class="cream-card">
+            <h3>UI/UX &amp; Prototyping</h3>
+            <p>Figma, Canva, Wireframing, Interactive Prototyping, Visual Hierarchy, User Workflows</p>
+          </article>
+
+          <article class="cream-card">
+            <h3>Front-End &amp; Code</h3>
+            <p>HTML, CSS, JavaScript, Java, Python, SQL, C++, COBOL</p>
+          </article>
+
+          <article class="cream-card">
+            <h3>Workflow &amp; Tools</h3>
+            <p>Git, GitHub, Visual Studio Code, MySQL Workbench, Jira, Notion</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="info-section">
+      <div class="container">
+        <div class="cream-card contact-panel">
+          <p class="section-label">GET IN TOUCH</p>
+          <h2>Let’s Build Something Clear &amp; Useful</h2>
+          <p>
+            Based in Taguig City, Philippines. Available for UI/UX design, front-end collaboration, and product
+            workflow work.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <a href="mailto:karlcaya0704@gmail.com" class="contact-value">karlcaya0704@gmail.com</a>
+              <button type="button" class="copy-btn" data-copy="karlcaya0704@gmail.com">Copy</button>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Phone</span>
+              <a href="tel:+639241053541" class="contact-value">09241053541</a>
+              <button type="button" class="copy-btn" data-copy="09241053541">Copy</button>
+            </div>
+          </div>
+
+          <div class="hero-actions contact-actions">
+            <a href="mailto:karlcaya0704@gmail.com" class="btn btn-coral">EMAIL ME</a>
+            <a href="tel:+639241053541" class="btn btn-outline-dark">CALL 09241053541</a>
+            <a href="https://github.com/caya-karlchristian" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">GITHUB</a>
+            <a href="https://www.linkedin.com/in/karl-christian-caya-8297a8188/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">LINKEDIN</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/My Logo.png" alt="KC Logo" class="footer-logo" />
+        <span>© <span id="year"></span> Karl Christian M. Caya</span>
+      </div>
+      <div class="footer-contact-inline">
+        <a href="mailto:karlcaya0704@gmail.com">karlcaya0704@gmail.com</a>
+        <span>·</span>
+        <a href="tel:+639241053541">09241053541</a>
+        <span>·</span>
+        <a href="#top" class="back-to-top">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div id="project-modal" class="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" tabindex="-1">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close project details">✕</button>
+
+      <div class="modal-hero">
+        <img id="modal-image" src="" alt="" />
+      </div>
+
+      <div class="modal-content">
+        <div class="modal-header-meta">
+          <span id="modal-category" class="meta-pill"></span>
+          <span id="modal-role" class="modal-role"></span>
+        </div>
+
+        <h2 id="modal-title"></h2>
+        <p id="modal-subtitle" class="modal-subtitle"></p>
+
+        <div id="modal-links" class="modal-links"></div>
+
+        <div class="modal-section">
+          <h3>Project Overview</h3>
+          <p id="modal-overview"></p>
+        </div>
+
+        <div class="modal-section">
+          <h3>Key Metrics &amp; Highlights</h3>
+          <ul id="modal-metrics" class="modal-list"></ul>
+        </div>
+
+        <div class="modal-two-col">
+          <div class="modal-section">
+            <h3>Key Features &amp; Architecture</h3>
+            <ul id="modal-features" class="modal-list"></ul>
+          </div>
+
+          <div class="modal-section">
+            <h3>My Contributions &amp; Deliverables</h3>
+            <ul id="modal-contributions" class="modal-list"></ul>
+          </div>
+        </div>
+
+        <div class="modal-section">
+          <h3>Tech Stack &amp; Tools</h3>
+          <div id="modal-stack" class="modal-stack"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
